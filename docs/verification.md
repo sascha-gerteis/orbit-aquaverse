@@ -1,4 +1,4 @@
-# ORBIT Aquaverse 8.6 verification
+# ORBIT Aquaverse 8.7 verification
 
 20 December 2026. All operational data used for checks was fictional.
 
@@ -29,3 +29,12 @@ GitHub Pages is a public demonstration. Work records are shared within the same 
 ## 8.6 layout checks
 
 18 areas and 70 major mapped features retain their aerial pixel coordinates. The developed site, main waterlines, curved pavilion, western kart/spa wing, eastern guest buildings and connected frontage replace the prior schematic arrangement. Nine saved cameras and a twelve-angle turntable use the same downloadable Blender geometry. Heights, covered routes and post-image changes remain approximate. The source image date and stated geolocation accuracy are recorded in park-model-notes.md.
+
+
+## 8.7 reference-detail revision
+
+The daily-work code is retained, apart from its displayed version. Model routes and guest-area geometry are revised. Rendered-view fallback, inventory search, both new cameras, dashboard embeds and public download reconstruction are checked for this release. The final check results appear below when completed.
+
+8.7 source/model checks passed: 18 selectable areas, 135 unique inventory IDs with finite coordinates and stated reference basis, 11 camera presets, all 3 Ghost Trap pods, animal runouts, gate, Surf’s Up gallery and Transylvania entry groups present. Final GLB validator: no errors. Repeated foliage uses 9 GPU instance groups with restored layer tags, reducing mesh draw nodes from 615 to approximately 242. The editable master’s 4 download parts reassemble byte for byte and the manifest size matches the final master. All 13 existing backend workflow/permission/safety tests pass. JS syntax checks pass.
+
+The current review browser’s WebGL path is not assumed validated by saved renders. The public UI and rendered-view fallback are checked separately; live camera/feed or production backend connectivity is not claimed.

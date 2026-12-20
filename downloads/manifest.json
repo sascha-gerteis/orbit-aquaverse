@@ -1,1 +1,32 @@
-{"blender": {"name": "ORBIT_Aquaverse_Park_8.6.blend", "bytes": 14621966, "type": "application/octet-stream", "parts": [{"path": "downloads/parts/blender86-00.part", "bytes": 7340032}, {"path": "downloads/parts/blender86-01.part", "bytes": 7281934}]}}
+{
+  "version": "8.7",
+  "files": {
+    "blender": {
+      "name": "ORBIT_Aquaverse_Park_8.7.blend",
+      "bytes": 22660877,
+      "sha256": "65bbf1929c7eaac0959174b611e120483b5fee04ac12f1c71eabd81315db6b80",
+      "parts": [
+        {
+          "url": "downloads/parts/blender87-00.part",
+          "bytes": 7340032,
+          "sha256": "109f90ef340f068bf712c3109252f0e25e85a47f1aa6cbe041558dad0e679cbf"
+        },
+        {
+          "url": "downloads/parts/blender87-01.part",
+          "bytes": 7340032,
+          "sha256": "11da84e2d9c57667d2996d43710663ba1d8eb4c8299a196193c0904458b8977b"
+        },
+        {
+          "url": "downloads/parts/blender87-02.part",
+          "bytes": 7340032,
+          "sha256": "8dc808d5d0d8e7ba43d4bb721f582d7f7f2cf329df1ad8e59e7ff0c7d889f1c9"
+        },
+        {
+          "url": "downloads/parts/blender87-03.part",
+          "bytes": 640781,
+          "sha256": "1e791cd7bf496bb2fbc04556e23344154872d0d99aa1c7a534f69b9aa6d50b83"
+        }
+      ]
+    }
+  }
+}
