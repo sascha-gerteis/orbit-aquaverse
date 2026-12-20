@@ -1,4 +1,4 @@
-# ORBIT Aquaverse 8.5
+# ORBIT Aquaverse 8.6
 
 [Management](https://sascha-gerteis.github.io/orbit-aquaverse/management.html) · [Employee dashboard](https://sascha-gerteis.github.io/orbit-aquaverse/team.html) · [Park explorer](https://sascha-gerteis.github.io/orbit-aquaverse/park.html)
 
@@ -6,9 +6,9 @@ The original Aquaverse operational dashboard is retained: 34 registers, 120 fict
 
 ## Park model
 
-The 8.4 primitive-layout scene is replaced with a photo-based 3D reconstruction. Includes hollow flumes and moulded seams, steel frames and stairs, the bamboo entrance, Transylvania water-play structures, Jumanji flumes and halfpipe, pool and river edges, the three-screen stage, detailed palms, planting, furniture and amenities. The portable GLB has physical materials and compressed geometry. An editable Blender master is included. See docs/park-model-notes.md for references and accuracy limits.
+The accepted detailed rendering style is retained. The site arrangement is rebuilt against a dated top-down aerial: irregular footprint, western kart/spa wing, traced lagoon and play-pool waterlines, curved food pavilion, southern river corridor, eastern guest facilities and connected frontage canopy. The explorer opens on the whole park and includes 18 areas, 70 mapped features, nine saved camera views and a searchable Contents panel. Editable Blender and portable GLB files are included.
 
-WebGL browsers load real geometry with orbit, zoom, picking, layers, saved cameras and a tour. Browsers without WebGL show clearly labelled rendered views and a twelve-angle turntable made from the same model. They do not run a fake low-detail software substitute. Dimensions and unobserved details remain approximate; this is not an as-built survey or an operational safety model.
+The aerial source is dated 23 March 2025; the newer attraction illustration reconciles later labels and additions. Heights, hidden details and later changes remain approximate. See docs/park-model-notes.md for source metadata and limits. The WebGL path uses real geometry. Browsers without WebGL use clearly labelled camera renders and a twelve-angle turntable from that same scene.
 
 ## Public demonstration
 
@@ -24,6 +24,6 @@ Task submission, manager acceptance and reflection are separate records. A refle
 
 ## Rebuilding the park assets
 
-The packed .blend file opens directly in Blender. The models/build-park85.py source recreates geometry and exports a master. models/render-park85.py renders the saved cameras from that master; install ImageMagick and official Open Image Denoise, with OIDN_DENOISE pointing to its executable. Use glTF Transform optimize with Draco compression and WebP textures for the browser GLB; preserve mesh extras and instances. Run models/fix-materials85.py after export to retain the Blender node colour multipliers. Run models/fix-materials85.py after export to retain the Blender node colour multipliers.
+The packed .blend file opens directly in Blender. The models/build-park86.py source recreates geometry and exports a master. models/render-park86.py renders the saved cameras from that master; install ImageMagick and official Open Image Denoise, with OIDN_DENOISE pointing to its executable. Use glTF Transform optimize with Draco compression and WebP textures for the browser GLB; preserve mesh extras and instances. Run models/fix-materials86.py after export to retain the Blender node colour multipliers. Run models/fix-materials86.py after export to retain the Blender node colour multipliers.
 
 Public downloads: [Repository source ZIP](https://github.com/sascha-gerteis/orbit-aquaverse/archive/refs/heads/main.zip) · [Blender master](download.html?file=blender). The Blender download joins GitHub-hosted parts in your browser. Full dashboard ZIPs supplied with this release include the original model file directly.

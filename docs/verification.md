@@ -1,4 +1,4 @@
-# ORBIT Aquaverse 8.5 verification
+# ORBIT Aquaverse 8.6 verification
 
 20 December 2026. All operational data used for checks was fictional.
 
@@ -25,8 +25,7 @@ Static checks verify the 34 preserved register definitions, 120 unique employee 
 
 GitHub Pages is a public demonstration. Work records are shared within the same browser/origin, not across devices. The retained authenticated server implementation requires deployment and connection configuration. Original departmental registers need server integration before production use. Operational records are fictional; public report links keep their original dates. No production sources or private AI are connected. 3D geometry is an approximate reconstruction, not an as-built model. Real device touch behaviour, staff timing, live systems and site sign-offs require on-site validation.
 
-## 8.5 model rebuild
 
-New Blender geometry replaces the primitive scene. Physical hollow flumes, steel stairs, railings and bracing, bamboo halls, Hotel Transylvania water-play scaffolding, detailed foliage, furniture and pool edges. Seven close/whole/overhead views, a wide dashboard view and twelve orbit frames are rendered from this same scene. Render denoising uses Intel Open Image Denoise. Source images are not substituted for geometry; stage screen artwork uses a small photographic texture. The downloadable master packs the material images. The portable GLB retains zone/layer metadata and instances repeated trees and palms.
+## 8.6 layout checks
 
-Final checks: all seven saved camera views, the wide hero, twelve orbit frames and HDR environment were generated. Desktop and 390-pixel layouts were inspected. Mobile whole-park selection and zoom worked. Portable GLB material factors were checked against the Blender node graphs.
+18 areas and 70 major mapped features retain their aerial pixel coordinates. The developed site, main waterlines, curved pavilion, western kart/spa wing, eastern guest buildings and connected frontage replace the prior schematic arrangement. Nine saved cameras and a twelve-angle turntable use the same downloadable Blender geometry. Heights, covered routes and post-image changes remain approximate. The source image date and stated geolocation accuracy are recorded in park-model-notes.md.
