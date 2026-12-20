@@ -1,28 +1,31 @@
-# ORBIT Aquaverse park model 8.4
+# Aquaverse park reconstruction 8.5
 
-Whole-park visual reconstruction, not an as-built or surveyed digital twin.
+## Replacement scope
 
-Includes Ghostbusters (three slides and dome), Jumanji (three slides and rock mountain), Zombieland (three attractions), Hotel Transylvania (nine illustrative slides), Surf’s Up, Mega Wave Pool and stage, Swallow Falls River, Emoji Golf (nine holes), Gran Turismo Race Club, bumper cars, onsen, sauna, entry, food outlets, guest services, parking and generic back-of-house massing.
+The 8.4 schematic primitive scene is superseded by a new Blender mesh. The main complex includes hollow enclosed/open flumes, alternating panels and seams, access stair treads, rails, platforms, cross-bracing, support bases, two red ride pods and a ribbed dome. Jumanji uses green flume paths traced from an overhead photograph and a yellow halfpipe. Hotel Transylvania is an open water-play scaffold with nine slide routes, buckets, bridges and an octopus entry, rather than a castle. The entrance uses a steep bamboo A-frame. Pools, river edges, FlowRider surfaces, stage, nine golf greens, kart circuit, canopies, cabanas, furniture, planting and guest facilities are modelled.
 
-## Accuracy
+The model is an original visual reconstruction from public photographs and a park illustration. Positions, dimensions, unobserved geometry, ride interiors and newer facility placements remain approximate. Landscaping placement includes inferred details. This is not a photogrammetric scan or as-built model. Do not use it for engineering, evacuation planning, inspection verification or operational release. No ride status is represented by model colours.
 
-The operator illustration establishes broad relative placement. Aerial imagery informs pool, roof, landscaping and tower massing. Coordinates, height, scale, slide curves, amenities and newer facilities are inferred. The older map calls the kart attraction Bad Boys; current operator branding is Gran Turismo. Bumper cars and wellness facility identities are current, but their placement is inferred. Generic service buildings are visual placeholders. The model does not represent hidden infrastructure or safe routes.
+## Files and rendering
 
-The model is for a product demonstration. Do not use it for engineering, evacuation planning, safety verification or release of a ride or pool. No operational status is encoded in colours.
+- ORBIT_Aquaverse_Park_8.5.blend: editable, packed-texture Blender master.
+- ORBIT_Aquaverse_Park_8.5.glb: physical-material portable mesh, compressed with Draco; photographic material textures use WebP.
+- park85-meta.json: named areas and camera presets.
+- renders: camera renders from the same Blender master. Standard Open Image Denoise processing reduces sampling noise; no image-generation model creates these views.
+- The WebGL viewer uses the GLB. A clearly labelled rendered-view fallback supports browsers without WebGL. The fallback offers saved cameras, a twelve-angle turntable and image zoom; arbitrary geometry orbit and layers require WebGL.
 
-## Sources
+## Reference basis
 
-- Current operator attraction directory: https://columbiapicturesaquaverse.com/en/
-- Operator Jumanji page: https://www.aquaversepark.com/attractions/jumanji-zone
-- Operator printed map photo: https://www.aquaversepark.com/blogs/how-to-have-fun-at-columbia-pictures-aquaverse-waterpark-pattaya
-- Printed operator illustration, archived reference: https://chillkacher.com/storage/2023/01/0353w12000ae05c6h9679_Z_1000_0.webp
-- Tourism Authority of Thailand aerial: https://www.tourismthailand.org/Entertainment/columbia-pictures-aquaverse
+- Operator attraction directory: https://columbiapicturesaquaverse.com/en/
+- Operator Jumanji page and overhead photograph: https://www.aquaversepark.com/attractions/jumanji-zone
+- Tourism Authority of Thailand attraction image: https://www.tourismthailand.org/Entertainment/columbia-pictures-aquaverse
+- Hotel Transylvania and ride-complex photographs: https://www.baypherehotel.com/th/promotions-stay-play-fun-th
+- Wave pool and screen reference: https://www.myguidepattaya.com/experiences/pattaya-columbia-pictures-aquaverse-ticket-activities
+- Bamboo entrance photograph: https://www.thaipost.net/news-update/247379/
+- Operator park illustration: media/park-map-reference.webp (older branding). Current attraction identities are reconciled with the current operator directory.
 
-Reference images remain the property of their respective owners. The geometry is an original approximate reconstruction. Three.js is MIT licensed; see models/vendor/LICENSE.three.txt.
+Reference photographs belong to their respective owners. The stage’s screen surfaces use the corresponding screen content from the wave-pool reference photograph.
 
-## Files
+## Material and code credits
 
-- park-scene.json: canonical 1,660-element scene and 15 selectable areas.
-- ORBIT_Aquaverse_Park_8.4.glb: portable model.
-- ORBIT_Aquaverse_Park_8.4.blend: editable Blender scene, grouped by area and material.
-- park.html: interactive local Three.js viewer with orbit, pan, zoom, camera presets, tour and layers.
+Poly Haven CC0 photographic materials: Concrete Floor 01, Palm Tree Bark and Aerial Grass Rock, https://polyhaven.com. Three.js and its loaders are MIT licensed; see models/vendor/LICENSE.three.txt. Draco is Apache 2.0; see models/vendor/LICENSE.draco.txt. Open Image Denoise is used as an offline rendering tool, not bundled in the site. glTF Transform is used for standard mesh compression.
