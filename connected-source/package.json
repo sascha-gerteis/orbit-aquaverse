@@ -1,1 +1,0 @@
-{"name":"orbit-aquaverse","version":"8.3.0","type":"module","private":true,"scripts":{"dev":"node server.mjs","build":"node scripts/build.mjs","test":"node --test tests/*.test.mjs","start":"node server.mjs"},"engines":{"node":">=22"}}
