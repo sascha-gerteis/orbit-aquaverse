@@ -1,0 +1,277 @@
+[
+  {
+    "id": "management",
+    "name": "Management",
+    "short": "Management",
+    "purpose": "Park direction, decisions and cross-team priorities.",
+    "image": "models/renders87/whole.jpg",
+    "leadRole": "Park director",
+    "leadId": "EMP-001",
+    "location": "Management office",
+    "modules": [
+      "employees",
+      "budgets",
+      "compliance"
+    ]
+  },
+  {
+    "id": "operations",
+    "name": "Park Operations",
+    "short": "Park Operations",
+    "purpose": "Attraction readiness, queues and a coordinated park day.",
+    "image": "models/renders87/slides.jpg",
+    "leadRole": "Operations supervisor",
+    "leadId": "EMP-003",
+    "location": "Jumanji",
+    "modules": [
+      "attractions",
+      "ridechecks",
+      "queues"
+    ]
+  },
+  {
+    "id": "lifeguards",
+    "name": "Lifeguards & Water Safety",
+    "short": "Lifeguards",
+    "purpose": "Assigned posts, coverage, briefings and required reviews.",
+    "image": "models/renders87/wave.jpg",
+    "leadRole": "Water safety supervisor",
+    "leadId": "EMP-015",
+    "location": "Mega Wave Pool",
+    "modules": [
+      "lifeguards",
+      "ridechecks",
+      "waterquality"
+    ]
+  },
+  {
+    "id": "admissions",
+    "name": "Admissions & Ticketing",
+    "short": "Admissions",
+    "purpose": "Entries, ticket channels and arriving groups.",
+    "image": "models/renders87/entrance.jpg",
+    "leadRole": "Admissions supervisor",
+    "leadId": "EMP-027",
+    "location": "Main entrance",
+    "modules": [
+      "tickets",
+      "visitors",
+      "vouchers",
+      "ecommerce"
+    ]
+  },
+  {
+    "id": "guest",
+    "name": "Guest Services",
+    "short": "Guest Services",
+    "purpose": "Guest requests, lost property, lockers and cabanas.",
+    "image": "models/renders87/river.jpg",
+    "leadRole": "Guest services supervisor",
+    "leadId": "EMP-035",
+    "location": "Guest services",
+    "modules": [
+      "service",
+      "inbox",
+      "surveys",
+      "lostproperty"
+    ]
+  },
+  {
+    "id": "engineering",
+    "name": "Engineering & Maintenance",
+    "short": "Engineering",
+    "purpose": "Assets, repairs, preventive work and parts.",
+    "image": "models/renders87/slides.jpg",
+    "leadRole": "Engineering supervisor",
+    "leadId": "EMP-043",
+    "location": "Pump plant",
+    "modules": [
+      "equipment",
+      "maintenance",
+      "purchases"
+    ]
+  },
+  {
+    "id": "water",
+    "name": "Water Quality & Utilities",
+    "short": "Water Quality",
+    "purpose": "Recorded readings, review status and resource use.",
+    "image": "models/renders87/wave.jpg",
+    "leadRole": "Water systems supervisor",
+    "leadId": "EMP-053",
+    "location": "Pump plant",
+    "modules": [
+      "waterquality",
+      "utilities",
+      "equipment"
+    ]
+  },
+  {
+    "id": "services",
+    "name": "Park Services",
+    "short": "Park Services",
+    "purpose": "Clean public areas, changing facilities and grounds.",
+    "image": "models/renders87/hotel.jpg",
+    "leadRole": "Park services supervisor",
+    "leadId": "EMP-058",
+    "location": "Guest facilities",
+    "modules": [
+      "cleaning",
+      "inventory",
+      "maintenance"
+    ]
+  },
+  {
+    "id": "security",
+    "name": "Security",
+    "short": "Security",
+    "purpose": "Patrols, public-area cameras and incident follow-up.",
+    "image": "models/renders87/entrance.jpg",
+    "leadRole": "Security supervisor",
+    "leadId": "EMP-066",
+    "location": "Main entrance",
+    "modules": [
+      "incidents",
+      "patrols",
+      "cameras"
+    ]
+  },
+  {
+    "id": "food",
+    "name": "Food & Beverage",
+    "short": "Food",
+    "purpose": "Outlets, best sellers, preparation and stock.",
+    "image": "models/renders87/whole.jpg",
+    "leadRole": "F&B supervisor",
+    "leadId": "EMP-073",
+    "location": "Bamboo Food Pavilion",
+    "modules": [
+      "pos",
+      "menus",
+      "inventory"
+    ]
+  },
+  {
+    "id": "retail",
+    "name": "Retail & Photography",
+    "short": "Retail",
+    "purpose": "Shop sales, products, replenishment and guest orders.",
+    "image": "models/renders87/entrance.jpg",
+    "leadRole": "Retail supervisor",
+    "leadId": "EMP-083",
+    "location": "Main shop",
+    "modules": [
+      "pos",
+      "products",
+      "inventory"
+    ]
+  },
+  {
+    "id": "sales",
+    "name": "Sales & Partnerships",
+    "short": "Sales",
+    "purpose": "Leads, quotations, group visits and agent follow-up.",
+    "image": "models/renders87/whole.jpg",
+    "leadRole": "Sales supervisor",
+    "leadId": "EMP-088",
+    "location": "Sales office",
+    "modules": [
+      "leads",
+      "quotations",
+      "bookings"
+    ]
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing",
+    "short": "Marketing",
+    "purpose": "Campaign results, content, channels and promotions.",
+    "image": "models/renders87/jumanji.jpg",
+    "leadRole": "Marketing supervisor",
+    "leadId": "EMP-093",
+    "location": "Marketing office",
+    "modules": [
+      "campaigns",
+      "contentplan",
+      "social"
+    ]
+  },
+  {
+    "id": "events",
+    "name": "Events & Entertainment",
+    "short": "Events",
+    "purpose": "Venue readiness, run sheets and coordinated crews.",
+    "image": "models/renders87/whole.jpg",
+    "leadRole": "Events supervisor",
+    "leadId": "EMP-098",
+    "location": "Hollywood Square",
+    "modules": [
+      "events",
+      "runsheets",
+      "bookings"
+    ]
+  },
+  {
+    "id": "people",
+    "name": "HR & Training",
+    "short": "HR",
+    "purpose": "People, shifts, attendance, learning and support.",
+    "image": "models/renders87/entrance.jpg",
+    "leadRole": "HR supervisor",
+    "leadId": "EMP-102",
+    "location": "Administration",
+    "modules": [
+      "employees",
+      "attendance",
+      "leave",
+      "recruitment",
+      "payroll",
+      "training"
+    ]
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "short": "Finance",
+    "purpose": "Reconciliation, costs, budgets, projections and cash.",
+    "image": "models/renders87/whole.jpg",
+    "leadRole": "Finance supervisor",
+    "leadId": "EMP-107",
+    "location": "Administration",
+    "modules": [
+      "ledger",
+      "invoices",
+      "budgets"
+    ]
+  },
+  {
+    "id": "purchasing",
+    "name": "Purchasing & Inventory",
+    "short": "Purchasing",
+    "purpose": "Requisitions, deliveries, suppliers and stock.",
+    "image": "models/renders87/whole.jpg",
+    "leadRole": "Purchasing supervisor",
+    "leadId": "EMP-112",
+    "location": "Central store",
+    "modules": [
+      "inventory",
+      "purchases",
+      "suppliers"
+    ]
+  },
+  {
+    "id": "it",
+    "name": "IT & Systems",
+    "short": "IT",
+    "purpose": "Ticketing, POS, access and support continuity.",
+    "image": "models/renders87/entrance.jpg",
+    "leadRole": "IT supervisor",
+    "leadId": "EMP-117",
+    "location": "Systems office",
+    "modules": [
+      "systems",
+      "support",
+      "access"
+    ]
+  }
+]

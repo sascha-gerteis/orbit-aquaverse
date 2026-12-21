@@ -1,40 +1,81 @@
-# ORBIT Aquaverse 8.7
+# ORBIT Aquaverse 11
 
-[Management](https://sascha-gerteis.github.io/orbit-aquaverse/management.html?v=8.7) · [Employee dashboard](https://sascha-gerteis.github.io/orbit-aquaverse/team.html?v=8.7) · [Park explorer](https://sascha-gerteis.github.io/orbit-aquaverse/park.html?v=8.7)
+A waterpark-specific ORBIT experience: one website, a management demo and an employee demo. Management follows park results, people, decisions and financial planning. Employees start with their shift, assigned work and relevant department tools.
 
-The original Aquaverse operational dashboard is retained: 34 registers, 120 fictional employee profiles, department dashboards, charts, editable records, organisation chart and 12 dated published report links. Daily work includes goals, learning, checklists, help, work submission, manager review, shift reflections and weekly history.
+## The three entry points
 
-## Park model
+| Open | Published address | File in this package |
+|---|---|---|
+| Website — the complete product introduction | [ORBIT Aquaverse](https://sascha-gerteis.github.io/orbit-aquaverse/) | `index.html` |
+| Management — the whole park and its people | [Management demo](https://sascha-gerteis.github.io/orbit-aquaverse/management.html) | `management.html` |
+| Team — an employee's working day | [Employee demo](https://sascha-gerteis.github.io/orbit-aquaverse/team.html) | `team.html` |
 
-The park model adds photograph-coordinate slide traces, three Ghost Trap pods, the full racing corridor, linked launch platforms, Viper's open bowl, a revised dome, detailed Transylvania play equipment and gateway, Surf's Up buildings, cabanas, dining furniture and smaller guest-area fittings. Eleven saved views and a twelve-angle turntable are generated from the same editable geometry. [Compare the photographs and model](https://sascha-gerteis.github.io/orbit-aquaverse/references.html).
+The website also links to the [guides](https://sascha-gerteis.github.io/orbit-aquaverse/guide.html), [product and pilot scope](https://sascha-gerteis.github.io/orbit-aquaverse/guide11/product.html), and [park explorer](https://sascha-gerteis.github.io/orbit-aquaverse/park.html). Published addresses show the version currently deployed there. Opening the local package does not update any hosted site.
 
-The footprint uses a dated aerial and the details use photographs of different dates. Heights, occluded connections and some small details remain reconstructed. The inventory count is not a completeness certification. See [source and accuracy notes](docs/park-model-notes.md). No exact/as-built replica or live operating-state map is claimed.
+## Review locally without publishing
 
-## Public demonstration
+You can inspect this package as often as needed without using a Netlify deployment or account update.
 
-No login is required. All operational employee, HR and financial records are fictional. Work records are saved in IndexedDB and shared between both views on the same browser/origin. Original registers retain localStorage edits; linked assignments use a stable source reference. Refresh preserves saved work. Different devices do not synchronise through GitHub Pages. The connected-source directory retains the authenticated backend implementation; production deployment and source connections remain configuration/integration work. Published digital reports retain their original reporting periods. No live camera, private AI, payroll or finance connection is claimed.
+1. Extract the entire ZIP into one folder. Keep the files and subfolders together.
+2. Start `Preview_Windows.bat` on Windows, or `Preview_Mac_Linux.command` on macOS/Linux.
+3. Open **http://127.0.0.1:8000/** in your browser. The website links to both demos and all supporting pages.
+4. Leave the preview window open while reviewing. Press **Ctrl+C** in that window to stop it.
 
-## Files and local use
+The launchers use an installed Python 3.8 or newer and serve only on this computer's loopback address. They do not install software, upload files or publish a site. No account is needed for the demo. Double-clicking `index.html` directly is not sufficient for its module scripts, data files and park viewer; use the local HTTP preview.
 
-Serve this directory over HTTP (for example python -m http.server 8000), then open management.html or team.html. The browser viewer and its dependencies are self-contained. The original planning document is intentionally excluded from the public repository.
+### If a launcher does not open
 
-## Safety
+Open a terminal in the extracted folder and run:
 
-Task submission, manager acceptance and reflection are separate records. A reflection does not qualify an employee, clock them out, complete unfinished tasks or accept work. Task acceptance never reopens a ride, releases a pool or changes an asset safety hold.
+**Windows, with the Python launcher installed:**
 
-## Rebuilding the park assets
+```bat
+py -3 -m http.server 8000 --bind 127.0.0.1 --directory .
+```
 
-The packed .blend file opens directly in Blender. The models/build-park87.py source recreates geometry and exports a master. models/render-park87.py renders the saved cameras from that master; install ImageMagick and official Open Image Denoise, with OIDN_DENOISE pointing to its executable. Use glTF Transform optimize with Draco compression and WebP textures for the browser GLB; preserve mesh extras and instances. Run models/fix-materials86.py after export to retain the Blender node colour multipliers. Run models/fix-materials86.py after export to retain the Blender node colour multipliers.
-
-Public downloads: [Repository source ZIP](https://github.com/sascha-gerteis/orbit-aquaverse/archive/refs/heads/main.zip) · [Blender master](download.html?file=blender). The Blender download joins GitHub-hosted parts in your browser. The repository includes both dashboard entry points, the viewer, editable geometry source, backend source and model download parts.
-
-A reproducible model export uses:
+**macOS or Linux:**
 
 ```sh
-blender -b -t 8 --python models/build-park87.py
-npx @gltf-transform/cli optimize models/ORBIT_Aquaverse_Park_8.7_uncompressed.glb models/ORBIT_Aquaverse_Park_8.7.glb --compress draco --texture-compress webp --texture-size 1024 --simplify false --flatten false --join false --instance true --palette false
-python3 models/fix-materials87.py models/ORBIT_Aquaverse_Park_8.7.glb
-# Set OIDN_DENOISE to the official oidnDenoise executable before rendering.
-blender -b -t 8 --python models/render-park87.py
-python3 models/package-download87.py
+python3 -m http.server 8000 --bind 127.0.0.1 --directory .
 ```
+
+If Python is missing, install Python 3 from [python.org](https://www.python.org/downloads/), then reopen the terminal and use the command above. On Linux, an existing distribution-provided Python 3 is also suitable. If port 8000 is already in use, stop the other preview or use `8001` in the command and browser address. On macOS/Linux, `bash Preview_Mac_Linux.command` is another way to run the included launcher.
+
+## A useful first review
+
+1. Start on the website to see how the two views fit together.
+2. In Management, open **Team** and select a person. Check their role, reporting line, shift and assigned work.
+3. Open **Business → Sales & Partnerships** for leads, quotations and visit planning. Open **Finance** for actuals, budgets, the 12-month forecast and 13-week cash plan.
+4. In Team, use **Preview role** to choose a fictional employee. Their **Today**, **My Tools**, **Schedule** and **My Team** views follow that role.
+5. Open a task, ask for help or submit a result. Switch to Management to review the same saved work. A shift update records achievements and learning separately from task acceptance.
+6. Use the **?** button for page-specific help. The guide center contains 26 topics with reading steps and user-controlled visual walkthroughs. **Watch video** appears when a recorded guide is included for that topic.
+
+## What is included
+
+- **18 proposed departments**, **49 operational registers** and **126 fictional profiles**.
+- Separate management and employee navigation, department records, employee responsibilities, linked work, help, submissions, review, learning and shift updates.
+- Waterpark financial planning based on attendance, admission yield, visitor spending and operating costs.
+- The inherited detailed Aquaverse park model, saved views, source references and existing model downloads. Release 11 does not rebuild its geometry.
+- Local fonts, portraits, application assets, guides and documentation.
+
+Park Services covers public areas, guest facilities, changing facilities and grounds. Hotel room and hotel housekeeping workflows are not part of this adaptation. **Hotel Transylvania** remains an Aquaverse attraction name in the retained model.
+
+## How demo data behaves
+
+The operational records and people are fictional. Supported changes persist in the **same browser at the same site address**. Both demos share that browser-local work. A different device, browser, profile, hostname or port has a separate copy. Private browsing or clearing site data can remove saved changes.
+
+The public demo has no employee authentication, shared multi-device database, live ticketing/POS, bank, accounting, payroll, camera or private-AI connection. Preview role is a demonstration selector. Ask ORBIT summarizes supported saved records; it is not a connected language model. Dated published source reports remain separate from the fictional operating figures.
+
+`connected-source/` preserves an earlier backend scaffold for engineering reference. It is not deployed by these static pages and is not already integrated with the current version 11 UI. See its [README](connected-source/README.md) before treating it as a starting point for implementation.
+
+Task acceptance does not reopen an attraction, release a pool, remove an asset hold, verify a qualification or clock an employee out. Operational authorization remains a separate process.
+
+## Further reading
+
+- [Release 11 scope and handover](docs/release-11.md)
+- [Product and pilot guide](docs/aquaverse11-guide.md)
+- [Park reconstruction sources and limitations](docs/park-model-notes.md)
+- [Park model references](https://sascha-gerteis.github.io/orbit-aquaverse/references.html)
+- [Repository source ZIP](https://github.com/sascha-gerteis/orbit-aquaverse/archive/refs/heads/main.zip)
+
+For developers: the static entry pages are at the package root; the shared work engine and dashboard modules are in `work/`; guides are in `guide11/`; operational registry data is in `restoration/`; park assets and reconstruction scripts are in `models/`. The launchers serve this root folder directly. The optional preview build script only copies files into `dist/`; it does not publish them.

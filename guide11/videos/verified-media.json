@@ -1,0 +1,1004 @@
+[
+  {
+    "key": "admissions",
+    "title": "Admissions & Ticketing",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 160405,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-admissions-v3.jpg",
+        "title": "Check the arrival picture",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/admissions-records-v3.jpg",
+        "title": "Read the exception",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "160405"
+      }
+    }
+  },
+  {
+    "key": "business",
+    "title": "Business by department",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 292820,
+    "scenes": [
+      {
+        "image": "guide11/screens/business-overview.jpg",
+        "title": "Choose the department",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/sales-records-v3.jpg",
+        "title": "Open the supporting records",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Financial_Planning.jpg",
+        "title": "Review the plan",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "292820"
+      }
+    }
+  },
+  {
+    "key": "directory",
+    "title": "Employees and responsibilities",
+    "kind": "Screen guide",
+    "duration": 16.0,
+    "bytes": 144726,
+    "scenes": [
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Employees_Final.jpg",
+        "title": "Find who does what",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/employee-my-team.jpg",
+        "title": "Give staff their context",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "144726"
+      }
+    }
+  },
+  {
+    "key": "engineering",
+    "title": "Engineering & Maintenance",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 169453,
+    "scenes": [
+      {
+        "image": "guide11/screens/engineering-records-v3.jpg",
+        "title": "See the maintenance context",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/engineering-asset-register-final.jpg",
+        "title": "Open the work or asset",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "169453"
+      }
+    }
+  },
+  {
+    "key": "events",
+    "title": "Events & Entertainment",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 163570,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-events-v2.jpg",
+        "title": "Plan the preparation",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/events-records-v2.jpg",
+        "title": "Open the event context",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "163570"
+      }
+    }
+  },
+  {
+    "key": "finance",
+    "title": "Attendance, revenue and cash",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 224701,
+    "scenes": [
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Finance_Assumptions.jpg",
+        "title": "Make assumptions explicit",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Financial_Planning.jpg",
+        "title": "Compare the year ahead",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Cash_Planning.jpg",
+        "title": "Check the cash timing",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "224701"
+      }
+    }
+  },
+  {
+    "key": "food",
+    "title": "Food & Beverage",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 160562,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-food-v2.jpg",
+        "title": "Read outlet priorities",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/food-records-v2.jpg",
+        "title": "Connect sales and supplies",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "160562"
+      }
+    }
+  },
+  {
+    "key": "guest",
+    "title": "Guest Services",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 183748,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-guest-v2.jpg",
+        "title": "Start with the guest need",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/guest-records-v2.jpg",
+        "title": "Find the supporting record",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "183748"
+      }
+    }
+  },
+  {
+    "key": "it",
+    "title": "IT & Systems",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 169457,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-it-v2.jpg",
+        "title": "Make support work visible",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/it-records-v2.jpg",
+        "title": "Open the support context",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "169457"
+      }
+    }
+  },
+  {
+    "key": "lifeguards",
+    "title": "Lifeguards & Water Safety",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 179566,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-lifeguards-v3.jpg",
+        "title": "Review coverage and checks",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/lifeguards-records-v3.jpg",
+        "title": "Find the assigned record",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "179566"
+      }
+    }
+  },
+  {
+    "key": "management",
+    "title": "Management priorities",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 232504,
+    "scenes": [
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Management_Final.jpg",
+        "title": "See the exception",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Employees_Final.jpg",
+        "title": "Give work an owner",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/reports-management-brief.jpg",
+        "title": "Review and follow up",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "232504"
+      }
+    }
+  },
+  {
+    "key": "marketing",
+    "title": "Marketing workflow",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 242563,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-marketing-v2.jpg",
+        "title": "Review the channel picture",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/employee-tools.jpg",
+        "title": "Choose a working tool",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/employee-draft.jpg",
+        "title": "Prepare it for review",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "242563"
+      }
+    }
+  },
+  {
+    "key": "operations",
+    "title": "Park Operations",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 190935,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-operations-v3.jpg",
+        "title": "Read the operating picture",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/operations-records-v3.jpg",
+        "title": "Open the relevant register",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "190935"
+      }
+    }
+  },
+  {
+    "key": "overview",
+    "title": "Management overview",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 230459,
+    "scenes": [
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Management_Final.jpg",
+        "title": "Start with the park",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Employees_Final.jpg",
+        "title": "Find the person",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/reports-management-brief.jpg",
+        "title": "Review the result",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "230459"
+      }
+    }
+  },
+  {
+    "key": "park",
+    "title": "Park operations",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 227078,
+    "scenes": [
+      {
+        "image": "guide11/screens/park-overview.jpg",
+        "title": "Start with a place",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/park-readiness-final.jpg",
+        "title": "Read the checks",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/operations-attractions.jpg",
+        "title": "Keep the context",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "227078"
+      }
+    }
+  },
+  {
+    "key": "people",
+    "title": "HR & Training",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 150414,
+    "scenes": [
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Employees_Final.jpg",
+        "title": "Find the employee",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/people-records-v2.jpg",
+        "title": "Open the people records",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "150414"
+      }
+    }
+  },
+  {
+    "key": "purchasing",
+    "title": "Purchasing & Inventory",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 152480,
+    "scenes": [
+      {
+        "image": "guide11/screens/purchasing-records-v2.jpg",
+        "title": "Connect demand and stock",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/purchasing-inventory-final.jpg",
+        "title": "Follow the receipt",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "152480"
+      }
+    }
+  },
+  {
+    "key": "reports",
+    "title": "Reports and sources",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 225151,
+    "scenes": [
+      {
+        "image": "guide11/screens/reports-management-brief.jpg",
+        "title": "Read the brief",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/reports-department.jpg",
+        "title": "Open department records",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/reports-sources.jpg",
+        "title": "Check published sources",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "225151"
+      }
+    }
+  },
+  {
+    "key": "retail",
+    "title": "Retail & Photography",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 169831,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-retail-v3.jpg",
+        "title": "Read sales and stock",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/retail-records-v3.jpg",
+        "title": "Follow the relevant item",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "169831"
+      }
+    }
+  },
+  {
+    "key": "sales",
+    "title": "Group sales and visits",
+    "kind": "Screen guide",
+    "duration": 32.0,
+    "bytes": 244055,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-sales-v3.jpg",
+        "title": "Read the pipeline",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/sales-quotation.jpg",
+        "title": "Prepare a quotation",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/sales-calendar.jpg",
+        "title": "Plan the visit",
+        "start": 16,
+        "end": 24
+      },
+      {
+        "image": "guide11/screens/sales-visit-record.jpg",
+        "title": "Keep the next action clear",
+        "start": 24,
+        "end": 32
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "32.000000",
+        "size": "244055"
+      }
+    }
+  },
+  {
+    "key": "schedule",
+    "title": "Your shift schedule",
+    "kind": "Screen guide",
+    "duration": 16.0,
+    "bytes": 121177,
+    "scenes": [
+      {
+        "image": "guide11/screens/employee-schedule.jpg",
+        "title": "Read your shift",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/employee-shift-tasks.jpg",
+        "title": "Expand the tasks",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "121177"
+      }
+    }
+  },
+  {
+    "key": "security",
+    "title": "Security",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 162050,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-security-v2.jpg",
+        "title": "Know the zone and issue",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/security-records-v2.jpg",
+        "title": "Use the relevant record",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "162050"
+      }
+    }
+  },
+  {
+    "key": "services",
+    "title": "Park Services",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 187957,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-services-v3.jpg",
+        "title": "Keep public areas ready",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/services-records-v3.jpg",
+        "title": "Connect care and stock",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "187957"
+      }
+    }
+  },
+  {
+    "key": "team",
+    "title": "The employee\u2019s day",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 188420,
+    "scenes": [
+      {
+        "image": "guide11/screens/ORBIT_Aquaverse_11_Team_Final.jpg",
+        "title": "Know your goal",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/employee-task-details.jpg",
+        "title": "Read \u201cDone means\u201d",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/employee-shift-update.jpg",
+        "title": "Finish with a useful update",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "188420"
+      }
+    }
+  },
+  {
+    "key": "tools",
+    "title": "Your department tools",
+    "kind": "Screen guide",
+    "duration": 24.0,
+    "bytes": 239961,
+    "scenes": [
+      {
+        "image": "guide11/screens/employee-department.jpg",
+        "title": "Open My Tools",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/employee-tools.jpg",
+        "title": "Choose the useful tool",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "image": "guide11/screens/employee-draft.jpg",
+        "title": "Keep a working draft",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "239961"
+      }
+    }
+  },
+  {
+    "key": "water",
+    "title": "Water Quality & Utilities",
+    "kind": "Screen orientation",
+    "duration": 16.0,
+    "bytes": 179485,
+    "scenes": [
+      {
+        "image": "guide11/screens/department-water-v2.jpg",
+        "title": "Read the assigned checks",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "image": "guide11/screens/water-records-v2.jpg",
+        "title": "Open the source log",
+        "start": 8,
+        "end": 16
+      }
+    ],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "format": {
+        "duration": "16.000000",
+        "size": "179485"
+      }
+    }
+  }
+]

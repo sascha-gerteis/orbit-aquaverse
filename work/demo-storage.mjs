@@ -1,22 +1,38 @@
 import {seed,execute,visible,resolveActor,uid,iso} from './model.mjs';
+import {getRegistry,departmentFor,DEPARTMENTS,TEAM_TASKS} from './domain11.mjs';
 const OWNER='public-demo-owner';
-const directory=await fetch(new URL('../restoration/original-registry.json',import.meta.url)).then(r=>r.json());
-function migrate(s){
- let rows=directory.employees.rows;
- try{const saved=JSON.parse(localStorage.getItem('orbit-client-preview-edition-aquaverse'));if(Array.isArray(saved?.employees))rows=saved.employees;}catch{}
- const known=new Set(s.people.map(p=>p.id)),today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Bangkok',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+export function migrate(s){
+ const directory=getRegistry(),rows=directory.employees.rows;let changed=false;
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Bangkok',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
  for(const r of rows){
   let p=s.people.find(p=>p.id===r.id);
-  if(!p){p={id:r.id,name:r.name,nameTh:r.name,department:r.department,role:r.role,roleTh:r.role,level:/supervisor/i.test(r.role)?'supervisor':'employee',managerId:'mgr',active:r.status!=='Inactive',qualifications:[],initials:r.name.split(' ').map(n=>n[0]).slice(0,2).join(''),color:'#3269ef'};s.people.push(p);}
-  else {p.name=r.name;p.role=r.role;p.department=r.department;}
-  if(!s.shifts.some(sh=>sh.employeeId===r.id))s.shifts.push({id:'shift-'+r.id+'-'+today,employeeId:r.id,workDate:today,start:today+'T02:00:00.000Z',end:today+'T11:00:00.000Z',location:r.department,supervisorId:'mgr'});
+  if(!p){p={id:r.id,name:r.name,nameTh:r.name,department:r.department,departmentId:r.departmentId,role:r.role,roleTh:r.role,level:/supervisor|director|duty manager/i.test(r.role)?'supervisor':'employee',managerId:r.managerId||'mgr',active:r.status!=='Inactive',qualifications:[],initials:r.name.split(' ').map(n=>n[0]).slice(0,2).join(''),color:'#285d4c'};s.people.push(p);changed=true;}
+  else {const next={name:r.name,role:r.role,level:r.id==='mgr'?'manager':/supervisor|director|duty manager/i.test(r.role)?'supervisor':'employee',department:r.department,departmentId:departmentFor(r.department).id,managerId:r.managerId||'mgr',active:r.status!=='Inactive'};if(Object.entries(next).some(([key,value])=>p[key]!==value)){Object.assign(p,next);changed=true;}}
+  if(r.id!=='mgr'&&!s.shifts.some(sh=>sh.employeeId===r.id&&sh.workDate===today)){changed=true;s.shifts.push({id:'shift-'+r.id+'-'+today,employeeId:r.id,workDate:today,start:today+'T02:00:00.000Z',end:today+'T11:00:00.000Z',location:r.location||r.department,supervisorId:p.managerId});}
  }
- if(!s.migrated84){s.version++;s.migrated84=true;}
+ for(const p of s.people){const d=departmentFor(p.id==='ploy'?'lifeguards':p);p.department=d.name;p.departmentId=d.id;}
+ for(const p of s.people.filter(p=>p.id!=='mgr'&&!s.tasks.some(t=>t.employeeId===p.id))){
+   const d=departmentFor(p),sh=s.shifts.find(x=>x.employeeId===p.id&&x.workDate===today),entries=TEAM_TASKS[d.id]||TEAM_TASKS.management;
+   if(!sh)continue;
+   for(const [j,[title,done,learning]]of entries.entries()){
+    const safety=['lifeguards','water'].includes(d.id)&&j===0;
+    changed=true;s.tasks.push({id:'aq11-'+p.id+'-'+j,employeeId:p.id,shiftId:sh.id,title,done,dailyGoal:entries[0][0],learning,apply:learning?'Apply the learning in this task and describe the result.':'',resource:'./guide.html?topic='+d.id,location:sh.location,priority:j===0?'high':'normal',status:'todo',revision:1,createdBy:'mgr',createdAt:iso(),reviewerId:p.managerId||'mgr',due:today+(j===0?'T14:00:00+07:00':'T17:00:00+07:00'),checklist:safety?['Read the approved site procedure','Record the required evidence','Submit to the designated qualified reviewer']:[],checked:[],safety,requiredQualification:safety?'pool-safety':'',attachments:[],history:[{at:iso(),actorId:'mgr',action:'sample assignment'}]});
+   }
+  }
+ if(!s.migrated11){
+  for(const p of s.people.filter(p=>p.level==='supervisor'&&['lifeguards','water'].includes(p.departmentId)))p.qualifications=['pool-safety'];
+  for(const a of directory.equipment.rows)if(!s.assets.some(x=>x.id===a.id))s.assets.push({id:a.id,name:a.name,location:a.location,status:a.status,serial:a.serial,nextService:a.service,ownerId:DEPARTMENTS.find(d=>d.id==='engineering').leadId,criticality:'normal',revision:1});
+  s.stock=directory.inventory.rows.map(r=>({id:r.id,name:r.name,onHand:r.qty,reorder:r.min,unit:r.unit}));
+  for(const d of DEPARTMENTS)for(const [i,[title,done,learning]]of TEAM_TASKS[d.id].entries())s.templates.push({id:'aq11-'+d.id+'-'+i,title,done,learning,checklist:[],department:d.name});
+  s.business.push({id:'aq11-sales-brief',kind:'Group visit brief',title:'Harbour Team Outing handover',details:'85 sample visitors. Confirm catering, arrival manifest and the event-team checkpoint before final confirmation.',status:'Draft — no external delivery',ownerId:DEPARTMENTS.find(d=>d.id==='sales').leadId,createdAt:iso()});
+  s.migrated11=true;s.version++;
+ }
+ if(changed)s.version++;
  return s;
 }
 
 const opening=new Promise((resolve,reject)=>{
-  const request=indexedDB.open('orbit-aquaverse-public-demo-1',1);
+  const request=indexedDB.open('orbit-aquaverse-public-demo-11',1);
   request.onupgradeneeded=()=>{request.result.createObjectStore('records');request.result.createObjectStore('files');};
   request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(new Error('Browser storage is unavailable. Allow site storage and reload this demo.'));
 });
@@ -35,7 +51,7 @@ export async function demoRequest(path,options={},actorId='mgr'){
   if(c.action==='membership.set')throw new Error('Employee account setup belongs to the server-backed installation. This public preview uses fictional roles.');
   return stateTransaction(actorId,(s,a)=>{const out=execute(s,a,c);
 if(c.action==='task.assign'&&c.payload?.related){
- try{const key='orbit-client-preview-edition-aquaverse',saved=JSON.parse(localStorage.getItem(key)||'null')||Object.fromEntries(Object.entries(directory).map(([k,m])=>[k,m.rows]));const row=saved[c.payload.related.module]?.find(r=>r.id===c.payload.related.id);if(row){row.workTaskId=out.result.tasks?.[0]?.id||row.workTaskId;localStorage.setItem(key,JSON.stringify(saved));}}catch{}
+ // Source links live on the shared task. Register state and operational release remain separate.
 }
 return {state:out.state,result:{ok:true,result:out.result,state:visible(out.state,a,OWNER)}};},true);
  }

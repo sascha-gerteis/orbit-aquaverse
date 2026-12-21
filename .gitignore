@@ -1,0 +1,7 @@
+.openai/
+node_modules/
+.DS_Store
+__pycache__/
+qa-output/
+dist/
+media/portraits/*.jpg

@@ -112,9 +112,9 @@ export function execute(original,actor,command) {
   }else if(action==='import.create'){
     insist(actor.level==='manager','Manager access required',403);insist(s.reportDefinitions.includes(p.report),'Choose a report');const rows=p.rows;insist(Array.isArray(rows)&&rows.length&&rows.length<=500,'Import between 1 and 500 rows');insist(rows.every(r=>r.source_id&&/^\d{4}-\d\d-\d\d$/.test(r.date)&&Number.isFinite(Number(r.value))),'Each row needs source_id, YYYY-MM-DD date and numeric value');const unique=new Set(rows.map(r=>r.source_id));insist(unique.size===rows.length,'Duplicate source IDs in this import');const row={id:uid('import'),report:p.report,rows:rows.map(r=>({source_id:text(r.source_id,100),date:r.date,value:Number(r.value),unit:text(r.unit,30)})),status:'Awaiting reconciliation',createdAt:now,by:actor.id};s.imports=s.imports.filter(i=>i.report!==p.report);s.imports.push(row);result=row;
   }else if(action==='business.save'){
-    insist(['manager','supervisor'].includes(actor.level)||['Marketing','Guest Service'].includes(actor.department),'Tool unavailable for your role',403);const row={id:uid('business'),kind:required(p.kind,'Type',100),title:required(p.title,'Title',200),details:text(p.details,6000),scheduledAt:text(p.scheduledAt,100),status:'Draft — no external delivery',ownerId:actor.id,createdAt:now};s.business.push(row);result=row;
+    insist(actor.active,'This employee account is inactive',403);const row={id:uid('business'),kind:required(p.kind,'Type',100),title:required(p.title,'Title',200),details:text(p.details,6000),scheduledAt:text(p.scheduledAt,100),status:'Draft — no external delivery',ownerId:actor.id,createdAt:now};s.business.push(row);result=row;
   }else if(action==='asset.save'){
-    insist(actor.level==='manager'||actor.department==='Engineering','Asset management requires Engineering or park management',403);
+    insist(actor.level==='manager'||['Engineering','Engineering & Maintenance'].includes(actor.department),'Asset management requires Engineering or park management',403);
     const current=p.id?s.assets.find(a=>a.id===p.id):null;
     if(p.id)insist(current,'Asset unavailable');
     const row=current||{id:required(p.assetId,'Asset ID',100),status:'Not commissioned — on hold',revision:0,history:[]};
